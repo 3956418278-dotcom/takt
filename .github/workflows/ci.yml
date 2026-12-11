@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Run unit tests
+        run: cargo test --locked
+
+      - name: Build release binary (warnings as errors)
+        env:
+          RUSTFLAGS: "-D warnings"
+        run: cargo build --release --locked
+
+      - name: Verify CLI smoke check and binary size
+        run: |
+          ls -lh target/release/takt
+          ./target/release/takt --version
+
+      - name: Check Python tooling syntax
+        run: python3 -m py_compile scripts/*.py

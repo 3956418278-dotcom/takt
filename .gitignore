@@ -1,0 +1,14 @@
+/target
+/data
+*.takt
+*.zip
+*.osm.pbf
+*.pbf
+*.jar
+*.log
+__pycache__/
+*.py[cod]
+bench/otp/
+bench/ui_preview.png
+bench/iso_beijing.png
+.DS_Store

@@ -1,0 +1,92 @@
+[
+  {
+    "city": "NYC Subway",
+    "date": "2026-12-10",
+    "queries": 100,
+    "otp": {
+      "cold_start_ms": 9732.1,
+      "idle_rss_mib": 294.4,
+      "post_rss_mib": 560.1,
+      "peak_rss_mib": 560.1,
+      "p50_ms": 175.86,
+      "p95_ms": 337.89,
+      "p99_ms": 455.27,
+      "mean_ms": 178.63,
+      "concurrent_qps": 8.1,
+      "graph_mib": 5.28
+    },
+    "takt": {
+      "cold_start_ms": 6.9,
+      "idle_rss_mib": 5.81,
+      "post_rss_mib": 9.43,
+      "peak_rss_mib": 9.43,
+      "p50_ms": 1.99,
+      "p95_ms": 2.95,
+      "p99_ms": 3.66,
+      "mean_ms": 1.91,
+      "concurrent_qps": 752.1,
+      "index_mib": 3.6
+    },
+    "speedups": {
+      "cold_start_x": 1409.6,
+      "p50_latency_x": 88.4,
+      "throughput_x": 92.5,
+      "memory_reduction_x": 59.4
+    },
+    "parity": {
+      "both_routed": 93,
+      "takt_only": 6,
+      "otp_only": 0,
+      "within_1m": 8,
+      "takt_earlier_than_otp": 84,
+      "within_2m": 9,
+      "within_5m": 19,
+      "median_diff_sec": -690.0
+    }
+  },
+  {
+    "city": "Portland TriMet",
+    "date": "2026-12-10",
+    "queries": 100,
+    "otp": {
+      "cold_start_ms": 8541.0,
+      "idle_rss_mib": 363.77,
+      "post_rss_mib": 888.57,
+      "peak_rss_mib": 888.57,
+      "p50_ms": 119.17,
+      "p95_ms": 444.17,
+      "p99_ms": 738.2,
+      "mean_ms": 161.9,
+      "concurrent_qps": 9.6,
+      "graph_mib": 16.47
+    },
+    "takt": {
+      "cold_start_ms": 21.7,
+      "idle_rss_mib": 11.79,
+      "post_rss_mib": 23.77,
+      "peak_rss_mib": 23.77,
+      "p50_ms": 6.23,
+      "p95_ms": 16.41,
+      "p99_ms": 20.37,
+      "mean_ms": 6.95,
+      "concurrent_qps": 223.6,
+      "index_mib": 10.31
+    },
+    "speedups": {
+      "cold_start_x": 393.1,
+      "p50_latency_x": 19.1,
+      "throughput_x": 23.3,
+      "memory_reduction_x": 37.4
+    },
+    "parity": {
+      "both_routed": 70,
+      "takt_only": 28,
+      "otp_only": 0,
+      "within_1m": 14,
+      "takt_earlier_than_otp": 55,
+      "within_2m": 14,
+      "within_5m": 14,
+      "median_diff_sec": -875.0
+    }
+  }
+]

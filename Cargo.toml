@@ -1,0 +1,20 @@
+[package]
+name = "takt"
+version = "0.2.0"
+edition = "2021"
+description = "Single-binary zero-copy mmap global public transit router and city-wide isochrone engine (OpenTripPlanner API compatible)"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/3956418278-dotcom/takt"
+keywords = ["transit", "gtfs", "raptor", "osm", "routing"]
+categories = ["command-line-utilities", "science::geo"]
+
+[dependencies]
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
